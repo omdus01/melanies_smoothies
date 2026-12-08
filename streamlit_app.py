@@ -22,8 +22,8 @@ st.stop()
 
 #Convert the snowpark Dataframe to a pandas dataframe so we can use LOC function
 pd_df=my_dataframe.to_pandas()
-st.dataframe(pd_df)
-st.stop()
+#st.dataframe(pd_df)
+#st.stop()
                                                                       
 ingredient_list= st.multiselect(
     "Choose upto 5 Ingredients:",
